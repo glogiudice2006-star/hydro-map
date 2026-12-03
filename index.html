@@ -178,7 +178,7 @@ alert("Gefundene Hydranten: " + data.elements.length);
 
   } catch (error) {
     if (error.name !== "AbortError") {
-     alert("OpenStreetMap-Fehler: " + error.message); 
+     console.error.("OpenStreetMap-Fehler: " + error.message); 
     }
   }
 }

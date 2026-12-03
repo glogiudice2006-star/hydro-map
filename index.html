@@ -1,4 +1,5 @@
- <!DOCTYPE html>
+
+<!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="UTF-8">
@@ -22,20 +23,66 @@ html, body, #map {
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
 <script>
-const map = L.map('map').setView([48.89, 8.70], 13);
+const map = L.map('map').setView([48.89, 8.7], 13);
 
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
   attribution: '&copy; OpenStreetMap contributors',
   maxZoom: 19
 }).addTo(map);
 
-L.circleMarker([48.89, 8.70], {
-  radius: 9,
-  color: '#ffffff',
-  weight: 2,
-  fillColor: '#ef4444',
-  fillOpacity: 1
-}).addTo(map).bindPopup('TEST – Kein echter Hydrant');
+const url = "https://dlhaiaxqkhzfeswwzjpo.supabase.co";
+const key = "sb_publishable_wqjhBqQU3qJ1j5gFNTVhjA_hf72Tm81";
+
+async function loadHydrants() {
+  try {
+    const response = await fetch(
+      url + "/rest/v1/hydrants?select=address,latitude,longitude,type,status,pressure",
+      {
+        headers: {
+          apikey: key
+        }
+      }
+    );
+
+    if (!response.ok) {
+      throw new Error("HTTP " + response.status);
+    }
+
+    const hydrants = await response.json();
+
+    hydrants.forEach(h => {
+      if (h.latitude == null || h.longitude == null) return;
+
+      const lat = Number(h.latitude);
+      const lng = Number(h.longitude);
+
+      if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
+      if (Math.abs(lat) > 90 || Math.abs(lng) > 180) return;
+
+      const popup = document.createElement("div");
+      popup.style.whiteSpace = "pre-line";
+      popup.textContent =
+        "Hydrant\n" +
+        "Adresse: " + (h.address || "Unbekannt") + "\n" +
+        "Typ: " + (h.type || "Unbekannt") + "\n" +
+        "Status: " + (h.status || "Unbekannt") + "\n" +
+        "Druck: " + (h.pressure ?? "Unbekannt");
+
+      L.circleMarker([lat, lng], {
+        radius: 9,
+        color: "white",
+        weight: 2,
+        fillColor: "#e53935",
+        fillOpacity: 1
+      }).addTo(map).bindPopup(popup);
+    });
+
+  } catch (error) {
+    alert("Datenbankfehler: " + error.message);
+  }
+}
+
+loadHydrants();
 </script>
 
 </body>

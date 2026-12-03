@@ -258,6 +258,109 @@ gpsButton.onAdd = function() {
 };
 
 gpsButton.addTo(map);
+  
+let nearestHighlight;
+let nearestLine;
+
+const nearestButton = L.control({
+  position: "topright"
+});
+
+nearestButton.onAdd = function() {
+  const button = L.DomUtil.create("button");
+
+  button.textContent = "🚒 Nächster Hydrant";
+
+  button.style.cssText =
+    "background:white;border:1px solid #aaa;border-radius:8px;padding:12px;font-size:15px;font-weight:bold;cursor:pointer;";
+
+  L.DomEvent.disableClickPropagation(button);
+
+  button.onclick = function() {
+    if (!gpsMarker) {
+      showLocation();
+      alert("Standort wird ermittelt. Bitte danach erneut drücken.");
+      return;
+    }
+
+    const position = gpsMarker.getLatLng();
+    let nearest = null;
+    let distance = Infinity;
+
+    map.eachLayer(function(layer) {
+      if (!(layer instanceof L.CircleMarker)) return;
+      if (layer === gpsMarker ||
+          layer === gpsCircle ||
+          layer === nearestHighlight) return;
+
+      if (!layer.getPopup()) return;
+
+      const point = layer.getLatLng();
+      const meters = map.distance(position, point);
+
+      if (meters < distance) {
+        distance = meters;
+        nearest = point;
+      }
+    });
+
+    if (!nearest) {
+      alert("Keine Hydranten geladen.");
+      return;
+    }
+
+    if (nearestHighlight) map.removeLayer(nearestHighlight);
+    if (nearestLine) map.removeLayer(nearestLine);
+
+    nearestLine = L.polyline(
+      [position, nearest], {
+        color: "#2196f3",
+        weight: 4,
+        dashArray: "8,8",
+        interactive: false
+      }
+    ).addTo(map);
+
+    nearestHighlight = L.circleMarker(nearest, {
+      radius: 16,
+      color: "#ff0000",
+      weight: 4,
+      fillOpacity: 0
+    }).addTo(map);
+
+    const popup = document.createElement("div");
+
+    popup.innerHTML =
+      "<b>🚒 Nächster erfasster Hydrant</b><br>" +
+      "Entfernung: " + Math.round(distance) +
+      " m Luftlinie<br>" +
+      "Nicht verifiziert – vor Ort prüfen.<br><br>";
+
+    const nav = document.createElement("a");
+    nav.textContent = "🧭 Navigation starten";
+    nav.href =
+      "https://www.google.com/maps/dir/?api=1&destination=" +
+      nearest.lat + "," + nearest.lng +
+      "&travelmode=walking";
+
+    nav.target = "_blank";
+    nav.rel = "noopener noreferrer";
+    popup.appendChild(nav);
+
+    map.fitBounds([position, nearest], {
+      padding: [50, 50],
+      maxZoom: 18
+    });
+
+    nearestHighlight.bindPopup(popup).openPopup();
+  };
+
+  return button;
+};
+
+nearestButton.addTo(map);
+
+
 </script>
 
 </body>

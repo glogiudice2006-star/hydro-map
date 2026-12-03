@@ -208,6 +208,57 @@ fetch("hydrants.geojson")
     }).addTo(map);
   })
   .catch(error => console.error(error));
+  let gpsMarker;
+let gpsCircle;
+
+function showLocation() {
+  map.locate({
+    setView: true,
+    maxZoom: 17,
+    enableHighAccuracy: true
+  });
+}
+
+map.on("locationfound", function(e) {
+  if (gpsMarker) map.removeLayer(gpsMarker);
+  if (gpsCircle) map.removeLayer(gpsCircle);
+
+  gpsCircle = L.circle(e.latlng, {
+    radius: e.accuracy,
+    color: "#2196f3",
+    fillOpacity: 0.1
+  }).addTo(map);
+
+  gpsMarker = L.circleMarker(e.latlng, {
+    radius: 9,
+    color: "white",
+    weight: 3,
+    fillColor: "#2196f3",
+    fillOpacity: 1
+  }).addTo(map).bindPopup("Dein Standort");
+});
+
+map.on("locationerror", function() {
+  alert("Bitte erlaube den Standortzugriff.");
+});
+
+const gpsButton = L.control({
+  position: "bottomright"
+});
+
+gpsButton.onAdd = function() {
+  const button = L.DomUtil.create("button");
+  button.innerHTML = "📍";
+  button.title = "Mein Standort";
+  button.style.cssText =
+    "background:white;border:1px solid #aaa;border-radius:8px;width:48px;height:48px;font-size:26px;cursor:pointer;";
+  L.DomEvent.disableClickPropagation(button);
+  button.onclick = showLocation;
+  return button;
+};
+
+gpsButton.addTo(map);
+showLocation();
 </script>
 
 </body>

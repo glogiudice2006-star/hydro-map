@@ -1,0 +1,4375 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-03T21:03:21Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/300160081",
+      "properties": {
+        "@id": "node/300160081",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7246517,
+          48.8818365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1573853995",
+      "properties": {
+        "@id": "node/1573853995",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7252213,
+          48.8815227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1573854262",
+      "properties": {
+        "@id": "node/1573854262",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7355276,
+          48.882938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1573854501",
+      "properties": {
+        "@id": "node/1573854501",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7338444,
+          48.8851683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1575187186",
+      "properties": {
+        "@id": "node/1575187186",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7250646,
+          48.8820079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1575187206",
+      "properties": {
+        "@id": "node/1575187206",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7263262,
+          48.8825661
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3326065515",
+      "properties": {
+        "@id": "node/3326065515",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "400",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.711152,
+          48.888715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3326711596",
+      "properties": {
+        "@id": "node/3326711596",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6943758,
+          48.8922283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3328419260",
+      "properties": {
+        "@id": "node/3328419260",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6956458,
+          48.8917385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3328462748",
+      "properties": {
+        "@id": "node/3328462748",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6960259,
+          48.8909672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3330379235",
+      "properties": {
+        "@id": "node/3330379235",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7002785,
+          48.8893528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3331632078",
+      "properties": {
+        "@id": "node/3331632078",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter:signed": "no",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.695218,
+          48.8905447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3331636004",
+      "properties": {
+        "@id": "node/3331636004",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6942857,
+          48.8908124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3332265412",
+      "properties": {
+        "@id": "node/3332265412",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7039825,
+          48.8873172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3332265413",
+      "properties": {
+        "@id": "node/3332265413",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6826424,
+          48.8898014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3332265414",
+      "properties": {
+        "@id": "node/3332265414",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6817666,
+          48.8899002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3332265415",
+      "properties": {
+        "@id": "node/3332265415",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6839418,
+          48.8899403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3332265416",
+      "properties": {
+        "@id": "node/3332265416",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6840902,
+          48.8907611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3332265417",
+      "properties": {
+        "@id": "node/3332265417",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter:signed": "no",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6993114,
+          48.8917301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3334030782",
+      "properties": {
+        "@id": "node/3334030782",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7000104,
+          48.8901621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3336232724",
+      "properties": {
+        "@id": "node/3336232724",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6967457,
+          48.8834003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3337722428",
+      "properties": {
+        "@id": "node/3337722428",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7041143,
+          48.8947496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3339838742",
+      "properties": {
+        "@id": "node/3339838742",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7038338,
+          48.8898011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3339838743",
+      "properties": {
+        "@id": "node/3339838743",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7037476,
+          48.8914618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3339838744",
+      "properties": {
+        "@id": "node/3339838744",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7125737,
+          48.891508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3343906718",
+      "properties": {
+        "@id": "node/3343906718",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7147895,
+          48.8927178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3343906719",
+      "properties": {
+        "@id": "node/3343906719",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7168751,
+          48.8943701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3343906720",
+      "properties": {
+        "@id": "node/3343906720",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7185586,
+          48.89564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3343906721",
+      "properties": {
+        "@id": "node/3343906721",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7220431,
+          48.8974025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3354742500",
+      "properties": {
+        "@id": "node/3354742500",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7169575,
+          48.8984039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3354747776",
+      "properties": {
+        "@id": "node/3354747776",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7239031,
+          48.8965949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3354747777",
+      "properties": {
+        "@id": "node/3354747777",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7253253,
+          48.8966636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3354752249",
+      "properties": {
+        "@id": "node/3354752249",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.729772,
+          48.8986728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3355534644",
+      "properties": {
+        "@id": "node/3355534644",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "400",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7137349,
+          48.8898451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3358628630",
+      "properties": {
+        "@id": "node/3358628630",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar",
+        "ref": "849"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7068529,
+          48.8934384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3359293495",
+      "properties": {
+        "@id": "node/3359293495",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7255741,
+          48.8998746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3359566874",
+      "properties": {
+        "@id": "node/3359566874",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7016354,
+          48.8893671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3359579895",
+      "properties": {
+        "@id": "node/3359579895",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6948334,
+          48.8913088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3366556694",
+      "properties": {
+        "@id": "node/3366556694",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7216557,
+          48.8995975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3367974930",
+      "properties": {
+        "@id": "node/3367974930",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6898228,
+          48.8933159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3368574835",
+      "properties": {
+        "@id": "node/3368574835",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter:signed": "no",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6977456,
+          48.8888091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3373755064",
+      "properties": {
+        "@id": "node/3373755064",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7118941,
+          48.897426
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3373762075",
+      "properties": {
+        "@id": "node/3373762075",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7062603,
+          48.8925535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3373764998",
+      "properties": {
+        "@id": "node/3373764998",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6944408,
+          48.8946616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3373767879",
+      "properties": {
+        "@id": "node/3373767879",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6771968,
+          48.8926387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3373769749",
+      "properties": {
+        "@id": "node/3373769749",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6911439,
+          48.8898473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3373770623",
+      "properties": {
+        "@id": "node/3373770623",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6693789,
+          48.8863371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3373775031",
+      "properties": {
+        "@id": "node/3373775031",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6981711,
+          48.8928565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3373775032",
+      "properties": {
+        "@id": "node/3373775032",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6992805,
+          48.8935891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3378079210",
+      "properties": {
+        "@id": "node/3378079210",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7109069,
+          48.8964093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3380086175",
+      "properties": {
+        "@id": "node/3380086175",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6776172,
+          48.8910979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3393860312",
+      "properties": {
+        "@id": "node/3393860312",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.657536,
+          48.9009432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3405168845",
+      "properties": {
+        "@id": "node/3405168845",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7135585,
+          48.8995962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3405168846",
+      "properties": {
+        "@id": "node/3405168846",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.71465,
+          48.899805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3411070496",
+      "properties": {
+        "@id": "node/3411070496",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6724097,
+          48.8971058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3411070497",
+      "properties": {
+        "@id": "node/3411070497",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "parking_lot",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6725134,
+          48.8978066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3411070500",
+      "properties": {
+        "@id": "node/3411070500",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.669946,
+          48.9008945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3411070501",
+      "properties": {
+        "@id": "node/3411070501",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.669139,
+          48.9013502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3411070503",
+      "properties": {
+        "@id": "node/3411070503",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6685184,
+          48.901678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3411070504",
+      "properties": {
+        "@id": "node/3411070504",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6669052,
+          48.9018254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3411070505",
+      "properties": {
+        "@id": "node/3411070505",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6642273,
+          48.9024503
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3411070506",
+      "properties": {
+        "@id": "node/3411070506",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6579407,
+          48.9029078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780157565",
+      "properties": {
+        "@id": "node/3780157565",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6964747,
+          48.8841455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780157566",
+      "properties": {
+        "@id": "node/3780157566",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground",
+        "ref": "714"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.696297,
+          48.8848079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780157567",
+      "properties": {
+        "@id": "node/3780157567",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "pillar",
+        "ref": "2522"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7143503,
+          48.8911382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780157568",
+      "properties": {
+        "@id": "node/3780157568",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground",
+        "ref": "283"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7151643,
+          48.8914906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780157569",
+      "properties": {
+        "@id": "node/3780157569",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground",
+        "ref": "3030"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6658407,
+          48.9016422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780157570",
+      "properties": {
+        "@id": "node/3780157570",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "80",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "underground",
+        "ref": "3031"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6672403,
+          48.901763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780157578",
+      "properties": {
+        "@id": "node/3780157578",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6608855,
+          48.9026134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780157579",
+      "properties": {
+        "@id": "node/3780157579",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "underground",
+        "ref": "3037"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6633562,
+          48.9028304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780157580",
+      "properties": {
+        "@id": "node/3780157580",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground",
+        "ref": "3038"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6615806,
+          48.9033151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780161968",
+      "properties": {
+        "@id": "node/3780161968",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6824664,
+          48.8905481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780673894",
+      "properties": {
+        "@id": "node/3780673894",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground",
+        "ref": "708"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6967543,
+          48.8828872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780673898",
+      "properties": {
+        "@id": "node/3780673898",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground",
+        "ref": "374"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6956294,
+          48.8856363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780673900",
+      "properties": {
+        "@id": "node/3780673900",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "underground",
+        "ref": "375"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6957341,
+          48.8860961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780673901",
+      "properties": {
+        "@id": "node/3780673901",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground",
+        "ref": "782"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7005706,
+          48.8866757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780673902",
+      "properties": {
+        "@id": "node/3780673902",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground",
+        "ref": "490"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.701664,
+          48.8872136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780673903",
+      "properties": {
+        "@id": "node/3780673903",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "parking_lot",
+        "fire_hydrant:type": "underground",
+        "ref": "2226"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7035159,
+          48.8876778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780673905",
+      "properties": {
+        "@id": "node/3780673905",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground",
+        "ref": "1090"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7067585,
+          48.8892563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780673906",
+      "properties": {
+        "@id": "node/3780673906",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7067721,
+          48.8892577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919142695",
+      "properties": {
+        "@id": "node/3919142695",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "80",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6542775,
+          48.905848
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393571",
+      "properties": {
+        "@id": "node/3919393571",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7494933,
+          48.8880771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393572",
+      "properties": {
+        "@id": "node/3919393572",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "80",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7504763,
+          48.8880379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393573",
+      "properties": {
+        "@id": "node/3919393573",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7507007,
+          48.888021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393574",
+      "properties": {
+        "@id": "node/3919393574",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7518907,
+          48.8878998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393575",
+      "properties": {
+        "@id": "node/3919393575",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "80",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7531685,
+          48.8878633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393576",
+      "properties": {
+        "@id": "node/3919393576",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:count": "2",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7540385,
+          48.8877176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393577",
+      "properties": {
+        "@id": "node/3919393577",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "80",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7493722,
+          48.8891217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393578",
+      "properties": {
+        "@id": "node/3919393578",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "80",
+        "fire_hydrant:position": "parking_lot",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7495949,
+          48.8889807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393579",
+      "properties": {
+        "@id": "node/3919393579",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "400",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7494171,
+          48.8896237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393580",
+      "properties": {
+        "@id": "node/3919393580",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "400",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7507166,
+          48.8896622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393581",
+      "properties": {
+        "@id": "node/3919393581",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "400",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7526656,
+          48.8893558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393582",
+      "properties": {
+        "@id": "node/3919393582",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:pressure": "300",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7493737,
+          48.8900063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393583",
+      "properties": {
+        "@id": "node/3919393583",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "400",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7544138,
+          48.8890858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393584",
+      "properties": {
+        "@id": "node/3919393584",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7477122,
+          48.887887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393585",
+      "properties": {
+        "@id": "node/3919393585",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7486584,
+          48.8874875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393586",
+      "properties": {
+        "@id": "node/3919393586",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7485868,
+          48.886959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393587",
+      "properties": {
+        "@id": "node/3919393587",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7487193,
+          48.8865759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393588",
+      "properties": {
+        "@id": "node/3919393588",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7486928,
+          48.8861312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393589",
+      "properties": {
+        "@id": "node/3919393589",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7478244,
+          48.885865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393590",
+      "properties": {
+        "@id": "node/3919393590",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7456393,
+          48.8871968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393591",
+      "properties": {
+        "@id": "node/3919393591",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7466712,
+          48.8876155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393593",
+      "properties": {
+        "@id": "node/3919393593",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7460454,
+          48.8866486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919393594",
+      "properties": {
+        "@id": "node/3919393594",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7460326,
+          48.8865432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491471",
+      "properties": {
+        "@id": "node/3919491471",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.734837,
+          48.8867203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491472",
+      "properties": {
+        "@id": "node/3919491472",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "80",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7347038,
+          48.8867292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491473",
+      "properties": {
+        "@id": "node/3919491473",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "80",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7348156,
+          48.8874938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491474",
+      "properties": {
+        "@id": "node/3919491474",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "80",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7349721,
+          48.8883445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491475",
+      "properties": {
+        "@id": "node/3919491475",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "80",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7364442,
+          48.8879245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491476",
+      "properties": {
+        "@id": "node/3919491476",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7320103,
+          48.8882969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491477",
+      "properties": {
+        "@id": "node/3919491477",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7320411,
+          48.8883793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491478",
+      "properties": {
+        "@id": "node/3919491478",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7348546,
+          48.8837593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491479",
+      "properties": {
+        "@id": "node/3919491479",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7346543,
+          48.883785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491480",
+      "properties": {
+        "@id": "node/3919491480",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7348359,
+          48.8833588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491481",
+      "properties": {
+        "@id": "node/3919491481",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7348529,
+          48.8828515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491482",
+      "properties": {
+        "@id": "node/3919491482",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7339249,
+          48.883393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491483",
+      "properties": {
+        "@id": "node/3919491483",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7462787,
+          48.909931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491484",
+      "properties": {
+        "@id": "node/3919491484",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7230584,
+          48.897343
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491485",
+      "properties": {
+        "@id": "node/3919491485",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7238222,
+          48.8977644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491486",
+      "properties": {
+        "@id": "node/3919491486",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.723408,
+          48.8971372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491487",
+      "properties": {
+        "@id": "node/3919491487",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7258902,
+          48.8979208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491488",
+      "properties": {
+        "@id": "node/3919491488",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7167644,
+          48.8810928
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491489",
+      "properties": {
+        "@id": "node/3919491489",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.716878,
+          48.8810437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491490",
+      "properties": {
+        "@id": "node/3919491490",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7161949,
+          48.8817542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491491",
+      "properties": {
+        "@id": "node/3919491491",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7170449,
+          48.8821049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491492",
+      "properties": {
+        "@id": "node/3919491492",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7172818,
+          48.8820386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491493",
+      "properties": {
+        "@id": "node/3919491493",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "400",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.717467,
+          48.8912502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491494",
+      "properties": {
+        "@id": "node/3919491494",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "400",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7184919,
+          48.8916097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491495",
+      "properties": {
+        "@id": "node/3919491495",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "400",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7193093,
+          48.8918624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491496",
+      "properties": {
+        "@id": "node/3919491496",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:count": "2",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7200912,
+          48.8921322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491497",
+      "properties": {
+        "@id": "node/3919491497",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7537397,
+          48.8868766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491498",
+      "properties": {
+        "@id": "node/3919491498",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7538997,
+          48.8868618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491499",
+      "properties": {
+        "@id": "node/3919491499",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7515881,
+          48.8874408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491500",
+      "properties": {
+        "@id": "node/3919491500",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7522883,
+          48.886992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491501",
+      "properties": {
+        "@id": "node/3919491501",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7513262,
+          48.8871977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491502",
+      "properties": {
+        "@id": "node/3919491502",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7509065,
+          48.8870963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491503",
+      "properties": {
+        "@id": "node/3919491503",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7499288,
+          48.8868688
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491504",
+      "properties": {
+        "@id": "node/3919491504",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7502118,
+          48.8859552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491505",
+      "properties": {
+        "@id": "node/3919491505",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7511653,
+          48.8860699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491506",
+      "properties": {
+        "@id": "node/3919491506",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.752261,
+          48.8862233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491507",
+      "properties": {
+        "@id": "node/3919491507",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.750134,
+          48.8862357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491508",
+      "properties": {
+        "@id": "node/3919491508",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7498804,
+          48.886012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491509",
+      "properties": {
+        "@id": "node/3919491509",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7085834,
+          48.8882778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491510",
+      "properties": {
+        "@id": "node/3919491510",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7074115,
+          48.8879817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491511",
+      "properties": {
+        "@id": "node/3919491511",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "250",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7074718,
+          48.8880734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491512",
+      "properties": {
+        "@id": "node/3919491512",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7089095,
+          48.8877074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491513",
+      "properties": {
+        "@id": "node/3919491513",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7076967,
+          48.8874461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919491514",
+      "properties": {
+        "@id": "node/3919491514",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7083368,
+          48.8875822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919536039",
+      "properties": {
+        "@id": "node/3919536039",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7469414,
+          48.8860866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919536040",
+      "properties": {
+        "@id": "node/3919536040",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7464868,
+          48.8861467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919536042",
+      "properties": {
+        "@id": "node/3919536042",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "250",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7349291,
+          48.8854194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919536043",
+      "properties": {
+        "@id": "node/3919536043",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.733832,
+          48.8858568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919536044",
+      "properties": {
+        "@id": "node/3919536044",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "parking_lot",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.747446,
+          48.8879074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919536045",
+      "properties": {
+        "@id": "node/3919536045",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7550227,
+          48.8853886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919536046",
+      "properties": {
+        "@id": "node/3919536046",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7547635,
+          48.8855102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919536047",
+      "properties": {
+        "@id": "node/3919536047",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7568512,
+          48.8875243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919536048",
+      "properties": {
+        "@id": "node/3919536048",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.757938,
+          48.8875374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919536049",
+      "properties": {
+        "@id": "node/3919536049",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "80",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7509583,
+          48.8880095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919536050",
+      "properties": {
+        "@id": "node/3919536050",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7192485,
+          48.8781333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919536051",
+      "properties": {
+        "@id": "node/3919536051",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7192901,
+          48.8781258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919536052",
+      "properties": {
+        "@id": "node/3919536052",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7182127,
+          48.8796852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919536053",
+      "properties": {
+        "@id": "node/3919536053",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.716569,
+          48.8781149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919536054",
+      "properties": {
+        "@id": "node/3919536054",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.716428,
+          48.8779924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919536055",
+      "properties": {
+        "@id": "node/3919536055",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7154827,
+          48.8794884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919536056",
+      "properties": {
+        "@id": "node/3919536056",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7562574,
+          48.885383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919537957",
+      "properties": {
+        "@id": "node/3919537957",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.755116,
+          48.8854365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919537958",
+      "properties": {
+        "@id": "node/3919537958",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7320545,
+          48.8815573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919537959",
+      "properties": {
+        "@id": "node/3919537959",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.72851,
+          48.881363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919537963",
+      "properties": {
+        "@id": "node/3919537963",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7256274,
+          48.8821886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919537965",
+      "properties": {
+        "@id": "node/3919537965",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7112973,
+          48.885797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919537966",
+      "properties": {
+        "@id": "node/3919537966",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.710337,
+          48.8862027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919537967",
+      "properties": {
+        "@id": "node/3919537967",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7365616,
+          48.8829351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919537969",
+      "properties": {
+        "@id": "node/3919537969",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7314227,
+          48.8883626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919537970",
+      "properties": {
+        "@id": "node/3919537970",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7302989,
+          48.8883723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919537971",
+      "properties": {
+        "@id": "node/3919537971",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7291737,
+          48.8883564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919537972",
+      "properties": {
+        "@id": "node/3919537972",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7101393,
+          48.8833882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919537973",
+      "properties": {
+        "@id": "node/3919537973",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:count": "2",
+        "fire_hydrant:diameter": "80",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.709275,
+          48.8845973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919537974",
+      "properties": {
+        "@id": "node/3919537974",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "80",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7106035,
+          48.8844472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919537975",
+      "properties": {
+        "@id": "node/3919537975",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.728187,
+          48.8859471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919537976",
+      "properties": {
+        "@id": "node/3919537976",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7289655,
+          48.8858519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919537977",
+      "properties": {
+        "@id": "node/3919537977",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7276597,
+          48.8872178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3919537978",
+      "properties": {
+        "@id": "node/3919537978",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7126287,
+          48.884957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3920299326",
+      "properties": {
+        "@id": "node/3920299326",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "400",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7148057,
+          48.8903695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3920299327",
+      "properties": {
+        "@id": "node/3920299327",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "400",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7135214,
+          48.889904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3920299328",
+      "properties": {
+        "@id": "node/3920299328",
+        "crossing": "traffic_signals",
+        "crossing:island": "yes",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "400",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground",
+        "highway": "crossing",
+        "tactile_paving": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7132489,
+          48.8898055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3920299329",
+      "properties": {
+        "@id": "node/3920299329",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "400",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.712604,
+          48.8896071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3920299330",
+      "properties": {
+        "@id": "node/3920299330",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "400",
+        "fire_hydrant:position": "parking_lot",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7121548,
+          48.8893291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3920299331",
+      "properties": {
+        "@id": "node/3920299331",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "400",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7108006,
+          48.8889319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3920299332",
+      "properties": {
+        "@id": "node/3920299332",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.71056,
+          48.8882988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3920299333",
+      "properties": {
+        "@id": "node/3920299333",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7116595,
+          48.8879434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3920299334",
+      "properties": {
+        "@id": "node/3920299334",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7137684,
+          48.8884198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3920299335",
+      "properties": {
+        "@id": "node/3920299335",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7153662,
+          48.889925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3920299336",
+      "properties": {
+        "@id": "node/3920299336",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7147903,
+          48.8893869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3920299337",
+      "properties": {
+        "@id": "node/3920299337",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7143785,
+          48.8889801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3920320864",
+      "properties": {
+        "@id": "node/3920320864",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7444861,
+          48.908556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3920320865",
+      "properties": {
+        "@id": "node/3920320865",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground",
+        "fixme": "Wo genau steht dieser Hydrant?"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7437989,
+          48.9080065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3922105424",
+      "properties": {
+        "@id": "node/3922105424",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7302819,
+          48.8821446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943269289",
+      "properties": {
+        "@id": "node/3943269289",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6772304,
+          48.8775893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943286602",
+      "properties": {
+        "@id": "node/3943286602",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6764178,
+          48.8791619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943290656",
+      "properties": {
+        "@id": "node/3943290656",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6764312,
+          48.8791689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943290751",
+      "properties": {
+        "@id": "node/3943290751",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6760771,
+          48.8786309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943290819",
+      "properties": {
+        "@id": "node/3943290819",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.675141,
+          48.8789872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943292557",
+      "properties": {
+        "@id": "node/3943292557",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6764392,
+          48.8791654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943293095",
+      "properties": {
+        "@id": "node/3943293095",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6773351,
+          48.8776078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943295114",
+      "properties": {
+        "@id": "node/3943295114",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6768898,
+          48.8769604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943295149",
+      "properties": {
+        "@id": "node/3943295149",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.67623,
+          48.8770627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943295904",
+      "properties": {
+        "@id": "node/3943295904",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6768094,
+          48.876874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943304036",
+      "properties": {
+        "@id": "node/3943304036",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6758116,
+          48.87638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943304901",
+      "properties": {
+        "@id": "node/3943304901",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6767423,
+          48.8760731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943305449",
+      "properties": {
+        "@id": "node/3943305449",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "350",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6976743,
+          48.886539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943305625",
+      "properties": {
+        "@id": "node/3943305625",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6969635,
+          48.8858979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943306172",
+      "properties": {
+        "@id": "node/3943306172",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6972156,
+          48.8868151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943306920",
+      "properties": {
+        "@id": "node/3943306920",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "400",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6844617,
+          48.882762
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943307222",
+      "properties": {
+        "@id": "node/3943307222",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6962205,
+          48.886577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943307777",
+      "properties": {
+        "@id": "node/3943307777",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6857063,
+          48.8819541
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943309247",
+      "properties": {
+        "@id": "node/3943309247",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "80",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6865592,
+          48.8830653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943309402",
+      "properties": {
+        "@id": "node/3943309402",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.684451,
+          48.8821023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943312371",
+      "properties": {
+        "@id": "node/3943312371",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.678644,
+          48.8715445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943313723",
+      "properties": {
+        "@id": "node/3943313723",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6823696,
+          48.8685611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943314363",
+      "properties": {
+        "@id": "node/3943314363",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "parking_lot",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6802024,
+          48.8706412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943315829",
+      "properties": {
+        "@id": "node/3943315829",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6815086,
+          48.8688681
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943317543",
+      "properties": {
+        "@id": "node/3943317543",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6830992,
+          48.8688646
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943319168",
+      "properties": {
+        "@id": "node/3943319168",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.686983,
+          48.8845557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943319169",
+      "properties": {
+        "@id": "node/3943319169",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.679336,
+          48.8709623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943322382",
+      "properties": {
+        "@id": "node/3943322382",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6866775,
+          48.8838387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943324558",
+      "properties": {
+        "@id": "node/3943324558",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6800146,
+          48.8706448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943327774",
+      "properties": {
+        "@id": "node/3943327774",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6772868,
+          48.8800967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943331963",
+      "properties": {
+        "@id": "node/3943331963",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "100",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7035859,
+          48.9237541
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943336629",
+      "properties": {
+        "@id": "node/3943336629",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "200",
+        "fire_hydrant:position": "parking_lot",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7168574,
+          48.9177705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11159724679",
+      "properties": {
+        "@id": "node/11159724679",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6777875,
+          48.8769287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11817690940",
+      "properties": {
+        "@id": "node/11817690940",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7437654,
+          48.9029017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12040008773",
+      "properties": {
+        "@id": "node/12040008773",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "150",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7030047,
+          48.8958675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12040022599",
+      "properties": {
+        "@id": "node/12040022599",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter": "300",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7051031,
+          48.8945321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12064752978",
+      "properties": {
+        "@id": "node/12064752978",
+        "emergency": "fire_hydrant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7032544,
+          48.8969926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12064780027",
+      "properties": {
+        "@id": "node/12064780027",
+        "emergency": "fire_hydrant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6993103,
+          48.8967462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12064924986",
+      "properties": {
+        "@id": "node/12064924986",
+        "emergency": "fire_hydrant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6980736,
+          48.8945134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12064941196",
+      "properties": {
+        "@id": "node/12064941196",
+        "emergency": "fire_hydrant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6991316,
+          48.8944758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12180367619",
+      "properties": {
+        "@id": "node/12180367619",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:diameter:signed": "no",
+        "fire_hydrant:position": "green",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6601441,
+          48.8882508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12981577476",
+      "properties": {
+        "@id": "node/12981577476",
+        "colour": "red",
+        "emergency": "fire_hydrant",
+        "panoramax": "8fe7d51d-b7cf-4115-845d-114f8e5376de"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7150702,
+          48.8974929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12982910997",
+      "properties": {
+        "@id": "node/12982910997",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6514002,
+          48.883238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13451327511",
+      "properties": {
+        "@id": "node/13451327511",
+        "colour": "red",
+        "couplings": "2",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "pillar",
+        "water_source": "main"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7313464,
+          48.83363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13460235855",
+      "properties": {
+        "@id": "node/13460235855",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "lane",
+        "fire_hydrant:type": "underground",
+        "water_source": "main"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7319734,
+          48.8326424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13789819162",
+      "properties": {
+        "@id": "node/13789819162",
+        "emergency": "fire_hydrant",
+        "fire_hydrant:type": "pillar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7571178,
+          48.9205634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14169783930",
+      "properties": {
+        "@id": "node/14169783930",
+        "emergency": "fire_hydrant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7268046,
+          48.8357912
+        ]
+      }
+    }
+  ]
+}

@@ -135,7 +135,21 @@ if (!response || !response.ok) {
 }
 
 
-    const data = await response.json();
+    const raw = await response.text();
+
+let data;
+
+try {
+  data = JSON.parse(raw);
+} catch (error) {
+  throw new Error(
+    "Ungültige Serverantwort: " + raw.slice(0, 150)
+  );
+}
+
+if (!Array.isArray(data.elements)) {
+  throw new Error("Keine gültigen Hydrantendaten");
+}
     if (request.signal.aborted) return;
 alert("Gefundene Hydranten: " + data.elements.length);
     data.elements.forEach(h => {

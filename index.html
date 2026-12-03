@@ -106,51 +106,46 @@ async function loadOSMHydrants() {
 
   try {
     
-if (request.signal.aborted) return;
-  "https://overpass-api.de/api/interpreter",
-  "https://overpass.kumi.systems/api/interpreter"
+
+const servers = [
+  "https://overpass.private.coffee/api/interpreter",
+  "https://overpass-api.de/api/interpreter"
 ];
 
-let response;
-let lastError;
+let data;
+let errors = [];
 
 for (const server of servers) {
   try {
-    response = await fetch(
-      server + "?data=" + encodeURIComponent(query),
-      {signal: request.signal}
-    );
+    const response = await fetch(server, {
+      method: "POST",
+      body: new URLSearchParams({data: query}),
+      signal: request.signal
+    });
 
-    if (response.ok) break;
+    if (!response.ok) {
+      throw new Error("HTTP " + response.status);
+    }
 
-    lastError = new Error("HTTP " + response.status);
+    const result = await response.json();
+
+    if (!Array.isArray(result.elements) || result.remark) {
+      throw new Error("Ungültige Hydrantendaten");
+    }
+
+    data = result;
+    break;
+
   } catch (error) {
     if (request.signal.aborted) return;
-    lastError = error;
+    errors.push(server + ": " + error.message);
   }
 }
 
-if (!response || !response.ok) {
-  throw lastError || new Error("Alle Server fehlgeschlagen");
+if (!data) {
+  throw new Error(errors.join("\n"));
 }
 
-
-    const raw = await response.text();
-
-let data;
-
-try {
-  data = JSON.parse(raw);
-} catch (error) {
-  throw new Error(
-    "Ungültige Serverantwort: " + raw.slice(-2000)
-  );
-}
-
-if (!Array.isArray(data.elements)) {
-  throw new Error("Keine gültigen Hydrantendaten");
-}
-    if (request.signal.aborted) return;
 alert("Gefundene Hydranten: " + data.elements.length);
     data.elements.forEach(h => {
       const type = h.tags?.["fire_hydrant:type"];

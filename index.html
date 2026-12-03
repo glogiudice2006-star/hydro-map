@@ -115,7 +115,7 @@ async function loadOSMHydrants() {
 
     const data = await response.json();
     if (request.signal.aborted) return;
-
+alert("Gefundene Hydranten: " + data.elements.length);
     data.elements.forEach(h => {
       const type = h.tags?.["fire_hydrant:type"];
 
@@ -147,7 +147,7 @@ async function loadOSMHydrants() {
 
   } catch (error) {
     if (error.name !== "AbortError") {
-      console.error(error);
+     alert("OpenStreetMap-Fehler: " + error.message); 
     }
   }
 }
